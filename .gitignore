@@ -1,0 +1,7 @@
+*.dcd
+*.chk
+*_solvated.pdb
+frames/
+*.mp4
+__pycache__/
+.ipynb_checkpoints/
